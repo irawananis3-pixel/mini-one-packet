@@ -8,7 +8,7 @@ turns a packet of instant noodles into a restaurant-grade bowl, to
 
 import os
 
-ENTRY = "Off the heat, whisk a knob of cold butter and a spoon of white miso into the broth until it turns glossy, nutty, and almost silky."
+ENTRY = "Off the heat, whisk a knob of cold butter and a spoon of white miso into the broth until it turns glossy, nutty, and silky — Sapporo miso-butter ramen, from one packet."
 
 
 def main() -> None:
